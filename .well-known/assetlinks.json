@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.shedsports.app",
+      "sha256_cert_fingerprints": ["1E:B5:44:46:34:83:D0:AA:19:86:DB:B4:51:DE:DE:B4:4B:EA:76:8D:F0:DC:F6:E7:C7:41:3B:9C:20:25:05:F8"]
+    }
+  }
+]
